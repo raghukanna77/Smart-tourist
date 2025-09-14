@@ -1,0 +1,94 @@
+name: smart_tourist
+description: Smart Tourist Safety System - A comprehensive Flutter application for tourist safety and assistance.
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core UI
+  cupertino_icons: ^1.0.8
+  
+  # State Management
+  provider: ^6.1.2
+  
+  # Local Storage
+  shared_preferences: ^2.2.3
+  
+  # Networking
+  http: ^1.2.1
+  
+  # WebView
+  webview_flutter: ^4.4.2
+  
+  # URL Launcher
+  url_launcher: ^6.2.6
+  
+  # Firebase
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  cloud_firestore: ^5.4.3
+  firebase_storage: ^12.3.2
+  
+  # Image Picker
+  image_picker: ^1.1.2
+  
+  # Location Services
+  geolocator: ^12.0.0
+  geocoding: ^3.0.0
+  
+  # Map Services
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+  
+  # Permissions
+  permission_handler: ^11.3.1
+  
+  # Utilities
+  intl: ^0.19.0
+  uuid: ^4.5.1
+  crypto: ^3.0.3
+  
+  # MongoDB
+  mongo_dart: ^0.10.5
+  
+  # Animation & UI
+  flutter_animate: ^4.5.0
+  glassmorphism: ^3.0.0
+  shimmer: ^3.0.0
+  lottie: ^3.1.2
+  flutter_staggered_animations: ^1.1.1
+  
+  # Charts
+  fl_chart: ^0.68.0
+  
+  # Speech & Text
+  speech_to_text: ^6.6.2
+  flutter_tts: ^3.8.5
+  
+  # Haptic Feedback
+  vibration: ^1.8.4
+  
+  # QR Code
+  qr_flutter: ^4.1.0
+  
+  # Sharing
+  share_plus: ^7.2.2
+  
+  # File System
+  path_provider: ^2.1.4
+  
+  # Blockchain (optional - for advanced features)
+  web3dart: ^2.7.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
