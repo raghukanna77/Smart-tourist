@@ -1,0 +1,13 @@
+// Your Firebase config object from Firebase Console
+const firebaseConfig = {
+  apiKey: "AIzaSyC1JKU9BakIVSn_nwwdpKj4JFNbYP7-4CA",
+  authDomain: "smart-tourist-app-f1c23.firebaseapp.com",
+  projectId: "smart-tourist-app-f1c23",
+  storageBucket: "smart-tourist-app-f1c23.firebasestorage.app",
+  messagingSenderId: "60967110016",
+  appId: "1:60967110016:web:8cc923b260dea0d1652d65",
+  measurementId: "G-MNEESF9XTL"
+};
+
+// Initialize Firebase
+firebase.initializeApp(firebaseConfig);
